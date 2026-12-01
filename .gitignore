@@ -13,3 +13,6 @@ wheels/
 data/
 analytics/dev.duckdb
 logs/
+analytics/prod.duckdb
+show
+analytics/show
