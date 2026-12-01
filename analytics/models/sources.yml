@@ -1,0 +1,8 @@
+sources:
+  - name: raw
+    tables:
+      - name: job_postings
+        description: "Table containing job postings information"
+        config:
+          external:
+            location: "../data/raw/raw_job_postings_*.parquet"
