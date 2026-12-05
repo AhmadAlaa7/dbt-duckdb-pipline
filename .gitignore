@@ -16,3 +16,7 @@ logs/
 analytics/prod.duckdb
 show
 analytics/show
+
+
+## Generated files
+.user.yml

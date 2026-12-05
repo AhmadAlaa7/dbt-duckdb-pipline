@@ -1,0 +1,8 @@
+analytics:
+  target: prod
+  
+  outputs:
+    prod:
+      type: duckdb
+      path: prod.duckdb
+      threads: 4
