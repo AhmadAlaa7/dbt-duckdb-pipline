@@ -20,3 +20,6 @@ analytics/show
 
 ## Generated files
 .user.yml
+
+docs/assets
+docs/info_schema
